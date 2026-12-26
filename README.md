@@ -39,7 +39,7 @@ GitHub ini menjadi ruang pengembangan teknologi, inovasi digital, dan kolaborasi
 
 ## Informasi dan Layanan
 
-- **Website:** [hsukab.bps.go.id](https://hulusungaiutarakab.bps.go.id)
+- **Website:** [hulusungaiutarakab.bps.go.id](https://hulusungaiutarakab.bps.go.id)
 - **Lokasi:** Kabupaten Hulu Sungai Utara, Kalimantan Selatan, Indonesia
 
 ## Penggunaan Repositori
