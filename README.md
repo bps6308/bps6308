@@ -5,7 +5,7 @@
 
 **BPS-Statistics Hulu Sungai Utara Regency**
 
-[![Website](https://img.shields.io/badge/Official_Website-0066B3?style=flat-square&logo=googlechrome&logoColor=white)](https://hsukab.bps.go.id)
+[![Website](https://img.shields.io/badge/Official_Website-0066B3?style=flat-square&logo=googlechrome&logoColor=white)](https://hulusungaiutarakab.bps.go.id)
 ![Statistics](https://img.shields.io/badge/Statistics-009B4D?style=flat-square)
 ![Innovation](https://img.shields.io/badge/Digital_Innovation-F7941D?style=flat-square)
 
